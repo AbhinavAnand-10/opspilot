@@ -1,4 +1,4 @@
-&#x20;<h1 align="center">🚀 OpsPilot</h1>
+<h1 align="center">🚀 OpsPilot</h1>
 
 
 
@@ -6,35 +6,39 @@
 
 
 
-<p align="center">
-
-&#x20; A modern customer support platform built to simplify ticket management, organize conversations, and streamline support operations.
-
-</p>
+<p align="center">A modern customer support platform built to simplify ticket management, organize conversations, and streamline support operations.</p>
 
 
 
 <p align="center">
 
-&#x20; <strong>Next.js</strong> · <strong>TypeScript</strong> · <strong>PostgreSQL</strong> · <strong>Prisma</strong> · <strong>Better Auth</strong>
+&#x20; <strong>Next.js 15</strong> \&nbsp; • \&nbsp;
+
+&#x20; <strong>React</strong> \&nbsp; • \&nbsp;
+
+&#x20; <strong>TypeScript</strong> \&nbsp; • \&nbsp;
+
+&#x20; <strong>PostgreSQL</strong> \&nbsp; • \&nbsp;
+
+&#x20; <strong>Prisma</strong>
 
 </p>
 
 
 
-\---
+<hr />
 
 
 
-<h2>✨ About the Project</h2>
+<h2>💡 About OpsPilot</h2>
 
 
 
-OpsPilot is a multi-tenant customer support workspace designed to bring customer conversations, ticket workflows, and team operations into one centralized platform.
+<p>OpsPilot is a multi-tenant customer support workspace designed to bring customer conversations, ticket workflows, and team operations into one centralized platform.</p>
 
 
 
-It focuses on building a structured and secure support environment with organization-level data isolation, authentication, and activity tracking.
+<p>It focuses on building a structured and secure support environment with organization-level data isolation, authentication, and activity tracking.</p>
 
 
 
@@ -42,25 +46,81 @@ It focuses on building a structured and secure support environment with organiza
 
 
 
-| Feature | Description |
+<table>
 
-|:--|:--|
+&#x20; <tr>
 
-| 📥 Unified Inbox | Search, filter, browse, and manage support tickets. |
+&#x20;   <th align="left">Feature</th>
 
-| 🎫 Ticket Management | Create tickets, manage conversations, and update ticket statuses. |
+&#x20;   <th align="left">Description</th>
 
-| 🏢 Multi-Tenant Workspaces | Keep organization data separated through workspace-level isolation. |
+&#x20; </tr>
 
-| 🔐 Authentication | Secure login, signup, session management, and logout. |
+&#x20; <tr>
 
-| 👥 Role-Based Access | Workspace membership and permission checks. |
+&#x20;   <td>📥 <strong>Unified Inbox</strong></td>
 
-| 📋 Audit Trails | Track important activities with actor attribution. |
+&#x20;   <td>Search, filter, browse, and manage support tickets from one interface.</td>
 
-| ⚙️ Workspace Settings | Manage account and workspace operations. |
+&#x20; </tr>
 
-| 🤖 AI Assistant | Scripted AI assistant prototype for demonstrating support workflows. |
+&#x20; <tr>
+
+&#x20;   <td>🎫 <strong>Ticket Management</strong></td>
+
+&#x20;   <td>Create tickets, manage conversations, and update ticket statuses.</td>
+
+&#x20; </tr>
+
+&#x20; <tr>
+
+&#x20;   <td>🏢 <strong>Multi-Tenant Workspaces</strong></td>
+
+&#x20;   <td>Organization-level data isolation through workspace-based architecture.</td>
+
+&#x20; </tr>
+
+&#x20; <tr>
+
+&#x20;   <td>🔐 <strong>Authentication</strong></td>
+
+&#x20;   <td>Secure signup, login, session management, and logout.</td>
+
+&#x20; </tr>
+
+&#x20; <tr>
+
+&#x20;   <td>👥 <strong>Role-Based Access</strong></td>
+
+&#x20;   <td>Workspace membership and permission validation.</td>
+
+&#x20; </tr>
+
+&#x20; <tr>
+
+&#x20;   <td>📋 <strong>Audit Trails</strong></td>
+
+&#x20;   <td>Track important activities with actor attribution.</td>
+
+&#x20; </tr>
+
+&#x20; <tr>
+
+&#x20;   <td>⚙️ <strong>Workspace Settings</strong></td>
+
+&#x20;   <td>Manage account and workspace operations.</td>
+
+&#x20; </tr>
+
+&#x20; <tr>
+
+&#x20;   <td>🤖 <strong>AI Assistant</strong></td>
+
+&#x20;   <td>Scripted AI assistant prototype for demonstrating support workflows.</td>
+
+&#x20; </tr>
+
+</table>
 
 
 
@@ -68,27 +128,65 @@ It focuses on building a structured and secure support environment with organiza
 
 
 
-\*\*Frontend:\*\* Next.js 15 · React · TypeScript
+<table>
 
+&#x20; <tr>
 
+&#x20;   <th align="left">Category</th>
 
-\*\*Backend:\*\* Next.js App Router · API Routes
+&#x20;   <th align="left">Technologies</th>
 
+&#x20; </tr>
 
+&#x20; <tr>
 
-\*\*Database:\*\* PostgreSQL · Neon
+&#x20;   <td>Frontend</td>
 
+&#x20;   <td>Next.js 15, React, TypeScript</td>
 
+&#x20; </tr>
 
-\*\*ORM:\*\* Prisma
+&#x20; <tr>
 
+&#x20;   <td>Backend</td>
 
+&#x20;   <td>Next.js App Router, API Routes</td>
 
-\*\*Authentication:\*\* Better Auth
+&#x20; </tr>
 
+&#x20; <tr>
 
+&#x20;   <td>Database</td>
 
-\*\*Testing:\*\* Vitest
+&#x20;   <td>PostgreSQL, Neon</td>
+
+&#x20; </tr>
+
+&#x20; <tr>
+
+&#x20;   <td>ORM</td>
+
+&#x20;   <td>Prisma</td>
+
+&#x20; </tr>
+
+&#x20; <tr>
+
+&#x20;   <td>Authentication</td>
+
+&#x20;   <td>Better Auth</td>
+
+&#x20; </tr>
+
+&#x20; <tr>
+
+&#x20;   <td>Testing</td>
+
+&#x20;   <td>Vitest</td>
+
+&#x20; </tr>
+
+</table>
 
 
 
@@ -96,11 +194,9 @@ It focuses on building a structured and secure support environment with organiza
 
 
 
-```text
+<pre>
 
 opspilot/
-
-│
 
 ├── prisma/
 
@@ -109,8 +205,6 @@ opspilot/
 │   ├── schema.prisma
 
 │   └── seed.ts
-
-│
 
 ├── src/
 
@@ -124,8 +218,6 @@ opspilot/
 
 │   │   └── settings/
 
-│   │
-
 │   ├── components/
 
 │   │   ├── auth/
@@ -136,13 +228,9 @@ opspilot/
 
 │   │   └── ui/
 
-│   │
-
 │   ├── hooks/
 
 │   └── lib/
-
-│
 
 ├── scripts/
 
@@ -150,7 +238,7 @@ opspilot/
 
 └── package.json
 
-```
+</pre>
 
 
 
@@ -158,99 +246,87 @@ opspilot/
 
 
 
-\*\*Prerequisites\*\*
+<p>Follow these steps to set up OpsPilot locally.</p>
 
 
 
-\- Node.js
-
-\- npm
-
-\- PostgreSQL database
-
-\- Git
+<h3>Prerequisites</h3>
 
 
 
-\*\*1. Clone the repository\*\*
+<ul>
+
+&#x20; <li>Node.js</li>
+
+&#x20; <li>npm</li>
+
+&#x20; <li>PostgreSQL database</li>
+
+&#x20; <li>Git</li>
+
+</ul>
 
 
 
-```bash
-
-git clone https://github.com/AbhinavAnand-10/opspilot.git
-
-cd opspilot
-
-```
+<h3>1. Clone the repository</h3>
 
 
 
-\*\*2. Install dependencies\*\*
+<pre><code>git clone https://github.com/AbhinavAnand-10/opspilot.git
+
+cd opspilot</code></pre>
 
 
 
-```bash
-
-npm install
-
-```
+<h3>2. Install dependencies</h3>
 
 
 
-\*\*3. Configure environment variables\*\*
+<pre><code>npm install</code></pre>
 
 
 
-Create a `.env` file in the project root and configure the database and authentication variables required by the application.
+<h3>3. Configure environment variables</h3>
 
 
 
-Refer to the Prisma and authentication configuration for the exact variable names.
+<p>Create a <code>.env</code> file in the project root and configure the database and authentication variables required by the application.</p>
 
 
 
-\*\*Never commit your `.env` file or expose credentials and authentication secrets.\*\*
+<p>Refer to the Prisma and authentication configuration for the exact variable names.</p>
 
 
 
-\*\*4. Generate Prisma Client\*\*
+<p>⚠️ <strong>Never commit your .env file or expose database credentials and authentication secrets.</strong></p>
 
 
 
-```bash
-
-npx prisma generate
-
-```
+<h3>4. Generate Prisma Client</h3>
 
 
 
-\*\*5. Apply database migrations\*\*
+<pre><code>npx prisma generate</code></pre>
 
 
 
-```bash
-
-npx prisma migrate deploy
-
-```
+<h3>5. Apply database migrations</h3>
 
 
 
-\*\*6. Run the development server\*\*
+<pre><code>npx prisma migrate deploy</code></pre>
 
 
 
-```bash
-
-npm run dev
-
-```
+<h3>6. Start the development server</h3>
 
 
 
-Open http://localhost:3000 to access OpsPilot.
+<pre><code>npm run dev</code></pre>
+
+
+
+<p>Open <a href="http://localhost:3000">http://localhost:3000</a> in your browser.</p>
 
 
 
@@ -258,31 +334,23 @@ Open http://localhost:3000 to access OpsPilot.
 
 
 
-Run logic tests:
+<p><strong>Run logic tests:</strong></p>
 
 
 
-```bash
-
-npm run test:logic
-
-```
+<pre><code>npm run test:logic</code></pre>
 
 
 
-Run the complete test suite:
+<p><strong>Run the complete test suite:</strong></p>
 
 
 
-```bash
-
-npm test
-
-```
+<pre><code>npm test</code></pre>
 
 
 
-The complete test suite requires a separately configured test database. Never use the production database for test execution.
+<p>Note: The complete test suite requires a separately configured test database. Never use the production database for test execution.</p>
 
 
 
@@ -290,37 +358,45 @@ The complete test suite requires a separately configured test database. Never us
 
 
 
-\- Server-side session verification.
+<ul>
 
-\- Workspace membership and role validation.
+&#x20; <li>Server-side session verification.</li>
 
-\- Organization-level data isolation.
+&#x20; <li>Workspace membership and role validation.</li>
 
-\- API input validation.
+&#x20; <li>Organization-level data isolation.</li>
 
-\- Origin protection.
+&#x20; <li>API input validation.</li>
 
-\- Audit event attribution.
+&#x20; <li>Origin protection.</li>
 
-\- Protected ticket and workspace operations.
+&#x20; <li>Audit event attribution.</li>
+
+&#x20; <li>Protected ticket and workspace operations.</li>
+
+</ul>
 
 
 
-<h2>🗺️ Future Roadmap</h2>
+<h2>🗺️ Roadmap</h2>
 
 
 
-\- \[ ] Live AI-powered response assistance.
+<ul>
 
-\- \[ ] Teammate invitations and collaboration.
+&#x20; <li>🔲 Live AI-powered response assistance.</li>
 
-\- \[ ] Advanced analytics and reporting.
+&#x20; <li>🔲 Teammate invitations and collaboration.</li>
 
-\- \[ ] Knowledge-base integration.
+&#x20; <li>🔲 Advanced analytics and reporting.</li>
 
-\- \[ ] Expanded ticket automation.
+&#x20; <li>🔲 Knowledge-base integration.</li>
 
-\- \[ ] Advanced workspace administration.
+&#x20; <li>🔲 Expanded ticket automation.</li>
+
+&#x20; <li>🔲 Advanced workspace administration.</li>
+
+</ul>
 
 
 
@@ -328,15 +404,15 @@ The complete test suite requires a separately configured test database. Never us
 
 
 
-The current version focuses on the core support inbox, authentication, workspace isolation, ticket workflows, and auditability.
+<p>The current version focuses on the core support inbox, authentication, workspace isolation, ticket workflows, and auditability.</p>
 
 
 
-The AI assistant is currently a scripted prototype. Live AI model integration is not enabled.
+<p><strong>AI Assistant:</strong> Currently a scripted prototype. Live AI model integration is not enabled.</p>
 
 
 
-\---
+<hr />
 
 
 
@@ -356,9 +432,7 @@ The AI assistant is currently a scripted prototype. Live AI model integration is
 
 
 
-<p align="center">
+<p align="center"><strong>OpsPilot</strong></p>
 
-&#x20; <strong>OpsPilot</strong> — Bringing structure and clarity to customer support operations. 🚀
-
-</p>
+<p align="center">Bringing structure and clarity to customer support operations. 🚀</p>
 
