@@ -1,82 +1,210 @@
-\# OpsPilot
+\# 🚀 OpsPilot
 
 
 
-\*\*A modern customer support workspace built for organized, secure, and efficient ticket management.\*\*
+\### Your Support Operations. One Unified Workspace.
 
 
 
-OpsPilot is a multi-tenant customer support inbox designed to help teams manage customer conversations, organize tickets, and maintain visibility across support operations. It combines a clean inbox experience with workspace-based access control, ticket workflows, and activity auditing.
+<p align="center">
+
+&#x20; A modern, multi-tenant customer support platform designed to streamline ticket management, organize customer conversations, and bring clarity to support operations.
+
+</p>
 
 
 
-\## Overview
+<p align="center">
+
+&#x20; <img src="https://img.shields.io/badge/Next.js-15-black?style=for-the-badge\&logo=next.js" alt="Next.js" />
+
+&#x20; <img src="https://img.shields.io/badge/TypeScript-Strict-blue?style=for-the-badge\&logo=typescript" alt="TypeScript" />
+
+&#x20; <img src="https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=for-the-badge\&logo=postgresql" alt="PostgreSQL" />
+
+&#x20; <img src="https://img.shields.io/badge/Prisma-ORM-2D3748?style=for-the-badge\&logo=prisma" alt="Prisma" />
+
+</p>
 
 
 
-Customer support teams need more than a shared inbox. They need a structured environment where conversations are organized, access is controlled, and important actions remain traceable.
+<p align="center">
+
+&#x20; <a href="https://github.com/AbhinavAnand-10/opspilot">Repository</a> •
+
+&#x20; <a href="#-features">Features</a> •
+
+&#x20; <a href="#-getting-started">Getting Started</a> •
+
+&#x20; <a href="#-roadmap">Roadmap</a>
+
+</p>
 
 
 
-OpsPilot brings these capabilities together in a single workspace.
+\---
 
 
 
-\## Features
+\## 💡 What is OpsPilot?
 
 
 
-\- \*\*Unified Support Inbox\*\* — Browse, search, filter, and manage support tickets from one interface.
-
-\- \*\*Ticket Management\*\* — Create tickets, view conversations, update ticket statuses, and manage support workflows.
-
-\- \*\*Multi-Tenant Workspaces\*\* — Separate organizations and their data with workspace-level isolation.
-
-\- \*\*Role-Based Access Control\*\* — Workspace membership and role-based permissions.
-
-\- \*\*Authentication\*\* — Secure sign-up, login, session handling, and logout.
-
-\- \*\*Audit Trails\*\* — Track important workspace and ticket activities with actor attribution.
-
-\- \*\*Workspace Management\*\* — Manage account and workspace-related settings.
-
-\- \*\*AI Assistant Interface\*\* — An interactive scripted AI-assistant prototype for demonstrating support workflows. Live AI model integration is not currently enabled.
-
-\- \*\*Responsive Interface\*\* — A modern interface designed for a streamlined support experience.
+OpsPilot is a customer support workspace built to make support operations more structured, secure, and manageable.
 
 
 
-\## Tech Stack
+Instead of scattered conversations and disconnected workflows, OpsPilot brings ticket management, customer interactions, workspace access, and activity tracking together in one unified interface.
 
 
 
-| Layer          | Technology                     |
-
-| -------------- | ------------------------------ |
-
-| Frontend       | Next.js 15, React, TypeScript  |
-
-| Styling        | CSS                            |
-
-| Backend        | Next.js App Router, API Routes |
-
-| Database       | PostgreSQL (Neon)              |
-
-| ORM            | Prisma                         |
-
-| Authentication | Better Auth                    |
-
-| Testing        | Vitest                         |
+\*\*Built with a focus on clean UI, secure architecture, and practical support workflows.\*\*
 
 
 
-\## Project Structure
+\---
+
+
+
+\## ✨ Features
+
+
+
+<table>
+
+<tr>
+
+<td width="50%">
+
+
+
+\### 📥 Unified Inbox
+
+A centralized interface to browse, search, filter, and manage customer support tickets.
+
+
+
+</td>
+
+<td width="50%">
+
+
+
+\### 🎫 Ticket Management
+
+Create tickets, manage conversations, and handle ticket status transitions.
+
+
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%">
+
+
+
+\### 🏢 Multi-Tenant Architecture
+
+Workspace-based organization with isolation between different organizations.
+
+
+
+</td>
+
+<td width="50%">
+
+
+
+\### 🔐 Authentication \& Access Control
+
+Server-side session verification, workspace membership, and role-based permissions.
+
+
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%">
+
+
+
+\### 📋 Activity \& Audit Logs
+
+Track important operations with activity records and actor attribution.
+
+
+
+</td>
+
+<td width="50%">
+
+
+
+\### 🤖 AI Assistant Interface
+
+An interactive scripted AI assistant prototype for demonstrating support workflows.
+
+
+
+</td>
+
+</tr>
+
+</table>
+
+
+
+\---
+
+
+
+\## 🛠️ Tech Stack
+
+
+
+| Category | Technology |
+
+|:--|:--|
+
+| Frontend | Next.js 15, React |
+
+| Language | TypeScript |
+
+| Backend | Next.js App Router, API Routes |
+
+| Database | PostgreSQL (Neon) |
+
+| ORM | Prisma |
+
+| Authentication | Better Auth |
+
+| Testing | Vitest |
+
+
+
+\---
+
+
+
+\## 🏗️ Architecture
+
+
+
+OpsPilot follows a modular application structure, keeping UI components, business logic, API routes, and database operations organized separately.
 
 
 
 ```text
 
 opspilot/
+
+│
 
 ├── prisma/
 
@@ -86,7 +214,7 @@ opspilot/
 
 │   └── seed.ts
 
-├── scripts/
+│
 
 ├── src/
 
@@ -100,6 +228,8 @@ opspilot/
 
 │   │   └── settings/
 
+│   │
+
 │   ├── components/
 
 │   │   ├── auth/
@@ -110,17 +240,35 @@ opspilot/
 
 │   │   └── ui/
 
+│   │
+
 │   ├── hooks/
 
 │   └── lib/
 
-└── tests/
+│
+
+├── scripts/
+
+├── tests/
+
+│
+
+└── package.json
 
 ```
 
 
 
-\## Getting Started
+\---
+
+
+
+\## ⚡ Getting Started
+
+
+
+Follow these steps to run OpsPilot locally.
 
 
 
@@ -168,15 +316,15 @@ npm install
 
 
 
-Create a local `.env` file in the project root and configure the database and authentication environment variables required by the application.
+Create a `.env` file in the project root and configure the database and authentication variables required by the application.
 
 
 
-Use the project's Prisma and authentication configuration as the source of truth for the required variable names.
+Use the Prisma and authentication configuration in the repository to identify the exact variable names and values.
 
 
 
-\*\*Never commit your `.env` file or expose database credentials and authentication secrets.\*\*
+> ⚠️ Never commit `.env` files, database credentials, or authentication secrets.
 
 
 
@@ -216,11 +364,15 @@ npm run dev
 
 
 
-Open \[http://localhost:3000](http://localhost:3000) in your browser.
+Open \*\*http://localhost:3000\*\* in your browser.
 
 
 
-\## Testing
+\---
+
+
+
+\## 🧪 Testing
 
 
 
@@ -248,47 +400,49 @@ npm test
 
 
 
-The complete test suite requires a separately configured test database. Do not point test execution at your production database.
+> The complete test suite requires a separately configured test database. Never use your production database for test execution.
 
 
 
-\## Security \& Architecture
+\---
 
 
 
-OpsPilot includes application-level safeguards designed for multi-tenant support workflows:
+\## 🔒 Security
+
+
+
+Security and data isolation are important parts of OpsPilot's architecture.
 
 
 
 \- Server-side session verification.
 
-\- Workspace membership and role checks.
+\- Workspace membership validation.
+
+\- Role-based access checks.
 
 \- Organization-level data isolation.
 
-\- Validated API inputs.
+\- API input validation.
 
 \- Origin protection.
 
-\- Audit activity attribution.
+\- Audit event attribution.
 
 \- Protected ticket and workspace operations.
 
 
 
-\## Current Scope
+\---
 
 
 
-OpsPilot is an evolving project. The current version focuses on the core support inbox, authentication, workspace isolation, ticket workflows, and auditability.
+\## 🗺️ Roadmap
 
 
 
-The AI assistant is currently a scripted prototype rather than a live AI integration. Features such as teammate invitations and expanded ticket pagination are potential areas for future development.
-
-
-
-\## Roadmap
+The project is actively evolving. Here are some areas planned for future development:
 
 
 
@@ -302,19 +456,7 @@ The AI assistant is currently a scripted prototype rather than a live AI integra
 
 \- \[ ] Expanded ticket automation.
 
-\- \[ ] More advanced workspace administration.
-
-
-
-\## Author
-
-
-
-\*\*Abhinav Anand\*\*
-
-
-
-GitHub: \[@AbhinavAnand-10](https://github.com/AbhinavAnand-10)
+\- \[ ] Advanced workspace administration.
 
 
 
@@ -322,7 +464,53 @@ GitHub: \[@AbhinavAnand-10](https://github.com/AbhinavAnand-10)
 
 
 
-\*OpsPilot — Bringing structure and clarity to customer support operations.\*
+\## 📌 Current Status
 
 
+
+OpsPilot currently focuses on the core support inbox, authentication, multi-tenant workspace isolation, ticket workflows, and auditability.
+
+
+
+\*\*Note:\*\* The AI assistant is currently a scripted prototype. Live AI model integration is not enabled yet.
+
+
+
+\---
+
+
+
+\## 👨‍💻 Author
+
+
+
+\*\*Abhinav Anand\*\*
+
+
+
+<p>
+
+&#x20; <a href="https://github.com/AbhinavAnand-10">
+
+&#x20;   <img src="https://img.shields.io/badge/GitHub-AbhinavAnand--10-181717?style=for-the-badge\&logo=github" alt="GitHub Profile" />
+
+&#x20; </a>
+
+</p>
+
+
+
+\---
+
+
+
+<p align="center">
+
+&#x20; <b>OpsPilot</b>
+
+&#x20; <br />
+
+&#x20; Bringing structure and clarity to customer support operations. 🚀
+
+</p>
 
