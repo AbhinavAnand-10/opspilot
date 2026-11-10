@@ -1,14 +1,14 @@
-\# 🚀 OpsPilot
+&#x20;<h1 align="center">🚀 OpsPilot</h1>
 
 
 
-\### Your Support Operations. One Unified Workspace.
+<h3 align="center">Your Support Operations. One Unified Workspace.</h3>
 
 
 
 <p align="center">
 
-&#x20; A modern, multi-tenant customer support platform designed to streamline ticket management, organize customer conversations, and bring clarity to support operations.
+&#x20; A modern customer support platform built to simplify ticket management, organize conversations, and streamline support operations.
 
 </p>
 
@@ -16,27 +16,7 @@
 
 <p align="center">
 
-&#x20; <img src="https://img.shields.io/badge/Next.js-15-black?style=for-the-badge\&logo=next.js" alt="Next.js" />
-
-&#x20; <img src="https://img.shields.io/badge/TypeScript-Strict-blue?style=for-the-badge\&logo=typescript" alt="TypeScript" />
-
-&#x20; <img src="https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=for-the-badge\&logo=postgresql" alt="PostgreSQL" />
-
-&#x20; <img src="https://img.shields.io/badge/Prisma-ORM-2D3748?style=for-the-badge\&logo=prisma" alt="Prisma" />
-
-</p>
-
-
-
-<p align="center">
-
-&#x20; <a href="https://github.com/AbhinavAnand-10/opspilot">Repository</a> •
-
-&#x20; <a href="#-features">Features</a> •
-
-&#x20; <a href="#-getting-started">Getting Started</a> •
-
-&#x20; <a href="#-roadmap">Roadmap</a>
+&#x20; <strong>Next.js</strong> · <strong>TypeScript</strong> · <strong>PostgreSQL</strong> · <strong>Prisma</strong> · <strong>Better Auth</strong>
 
 </p>
 
@@ -46,157 +26,73 @@
 
 
 
-\## 💡 What is OpsPilot?
+<h2>✨ About the Project</h2>
 
 
 
-OpsPilot is a customer support workspace built to make support operations more structured, secure, and manageable.
+OpsPilot is a multi-tenant customer support workspace designed to bring customer conversations, ticket workflows, and team operations into one centralized platform.
 
 
 
-Instead of scattered conversations and disconnected workflows, OpsPilot brings ticket management, customer interactions, workspace access, and activity tracking together in one unified interface.
+It focuses on building a structured and secure support environment with organization-level data isolation, authentication, and activity tracking.
 
 
 
-\*\*Built with a focus on clean UI, secure architecture, and practical support workflows.\*\*
+<h2>⚡ Key Features</h2>
 
 
 
-\---
-
-
-
-\## ✨ Features
-
-
-
-<table>
-
-<tr>
-
-<td width="50%">
-
-
-
-\### 📥 Unified Inbox
-
-A centralized interface to browse, search, filter, and manage customer support tickets.
-
-
-
-</td>
-
-<td width="50%">
-
-
-
-\### 🎫 Ticket Management
-
-Create tickets, manage conversations, and handle ticket status transitions.
-
-
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%">
-
-
-
-\### 🏢 Multi-Tenant Architecture
-
-Workspace-based organization with isolation between different organizations.
-
-
-
-</td>
-
-<td width="50%">
-
-
-
-\### 🔐 Authentication \& Access Control
-
-Server-side session verification, workspace membership, and role-based permissions.
-
-
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%">
-
-
-
-\### 📋 Activity \& Audit Logs
-
-Track important operations with activity records and actor attribution.
-
-
-
-</td>
-
-<td width="50%">
-
-
-
-\### 🤖 AI Assistant Interface
-
-An interactive scripted AI assistant prototype for demonstrating support workflows.
-
-
-
-</td>
-
-</tr>
-
-</table>
-
-
-
-\---
-
-
-
-\## 🛠️ Tech Stack
-
-
-
-| Category | Technology |
+| Feature | Description |
 
 |:--|:--|
 
-| Frontend | Next.js 15, React |
+| 📥 Unified Inbox | Search, filter, browse, and manage support tickets. |
 
-| Language | TypeScript |
+| 🎫 Ticket Management | Create tickets, manage conversations, and update ticket statuses. |
 
-| Backend | Next.js App Router, API Routes |
+| 🏢 Multi-Tenant Workspaces | Keep organization data separated through workspace-level isolation. |
 
-| Database | PostgreSQL (Neon) |
+| 🔐 Authentication | Secure login, signup, session management, and logout. |
 
-| ORM | Prisma |
+| 👥 Role-Based Access | Workspace membership and permission checks. |
 
-| Authentication | Better Auth |
+| 📋 Audit Trails | Track important activities with actor attribution. |
 
-| Testing | Vitest |
+| ⚙️ Workspace Settings | Manage account and workspace operations. |
 
-
-
-\---
+| 🤖 AI Assistant | Scripted AI assistant prototype for demonstrating support workflows. |
 
 
 
-\## 🏗️ Architecture
+<h2>🛠️ Technology Stack</h2>
 
 
 
-OpsPilot follows a modular application structure, keeping UI components, business logic, API routes, and database operations organized separately.
+\*\*Frontend:\*\* Next.js 15 · React · TypeScript
+
+
+
+\*\*Backend:\*\* Next.js App Router · API Routes
+
+
+
+\*\*Database:\*\* PostgreSQL · Neon
+
+
+
+\*\*ORM:\*\* Prisma
+
+
+
+\*\*Authentication:\*\* Better Auth
+
+
+
+\*\*Testing:\*\* Vitest
+
+
+
+<h2>🏗️ Project Structure</h2>
 
 
 
@@ -252,27 +148,17 @@ opspilot/
 
 ├── tests/
 
-│
-
 └── package.json
 
 ```
 
 
 
-\---
+<h2>🚀 Getting Started</h2>
 
 
 
-\## ⚡ Getting Started
-
-
-
-Follow these steps to run OpsPilot locally.
-
-
-
-\### Prerequisites
+\*\*Prerequisites\*\*
 
 
 
@@ -286,7 +172,7 @@ Follow these steps to run OpsPilot locally.
 
 
 
-\### 1. Clone the repository
+\*\*1. Clone the repository\*\*
 
 
 
@@ -300,7 +186,7 @@ cd opspilot
 
 
 
-\### 2. Install dependencies
+\*\*2. Install dependencies\*\*
 
 
 
@@ -312,7 +198,7 @@ npm install
 
 
 
-\### 3. Configure environment variables
+\*\*3. Configure environment variables\*\*
 
 
 
@@ -320,15 +206,15 @@ Create a `.env` file in the project root and configure the database and authenti
 
 
 
-Use the Prisma and authentication configuration in the repository to identify the exact variable names and values.
+Refer to the Prisma and authentication configuration for the exact variable names.
 
 
 
-> ⚠️ Never commit `.env` files, database credentials, or authentication secrets.
+\*\*Never commit your `.env` file or expose credentials and authentication secrets.\*\*
 
 
 
-\### 4. Generate Prisma Client
+\*\*4. Generate Prisma Client\*\*
 
 
 
@@ -340,7 +226,7 @@ npx prisma generate
 
 
 
-\### 5. Apply database migrations
+\*\*5. Apply database migrations\*\*
 
 
 
@@ -352,7 +238,7 @@ npx prisma migrate deploy
 
 
 
-\### 6. Start the development server
+\*\*6. Run the development server\*\*
 
 
 
@@ -364,19 +250,15 @@ npm run dev
 
 
 
-Open \*\*http://localhost:3000\*\* in your browser.
+Open http://localhost:3000 to access OpsPilot.
 
 
 
-\---
+<h2>🧪 Testing</h2>
 
 
 
-\## 🧪 Testing
-
-
-
-Run the logic tests:
+Run logic tests:
 
 
 
@@ -400,27 +282,17 @@ npm test
 
 
 
-> The complete test suite requires a separately configured test database. Never use your production database for test execution.
+The complete test suite requires a separately configured test database. Never use the production database for test execution.
 
 
 
-\---
-
-
-
-\## 🔒 Security
-
-
-
-Security and data isolation are important parts of OpsPilot's architecture.
+<h2>🔒 Security</h2>
 
 
 
 \- Server-side session verification.
 
-\- Workspace membership validation.
-
-\- Role-based access checks.
+\- Workspace membership and role validation.
 
 \- Organization-level data isolation.
 
@@ -434,15 +306,7 @@ Security and data isolation are important parts of OpsPilot's architecture.
 
 
 
-\---
-
-
-
-\## 🗺️ Roadmap
-
-
-
-The project is actively evolving. Here are some areas planned for future development:
+<h2>🗺️ Future Roadmap</h2>
 
 
 
@@ -460,19 +324,15 @@ The project is actively evolving. Here are some areas planned for future develop
 
 
 
-\---
+<h2>📌 Current Status</h2>
 
 
 
-\## 📌 Current Status
+The current version focuses on the core support inbox, authentication, workspace isolation, ticket workflows, and auditability.
 
 
 
-OpsPilot currently focuses on the core support inbox, authentication, multi-tenant workspace isolation, ticket workflows, and auditability.
-
-
-
-\*\*Note:\*\* The AI assistant is currently a scripted prototype. Live AI model integration is not enabled yet.
+The AI assistant is currently a scripted prototype. Live AI model integration is not enabled.
 
 
 
@@ -480,37 +340,25 @@ OpsPilot currently focuses on the core support inbox, authentication, multi-tena
 
 
 
-\## 👨‍💻 Author
+<h2 align="center">👨‍💻 Built By</h2>
 
 
 
-\*\*Abhinav Anand\*\*
-
-
-
-<p>
-
-&#x20; <a href="https://github.com/AbhinavAnand-10">
-
-&#x20;   <img src="https://img.shields.io/badge/GitHub-AbhinavAnand--10-181717?style=for-the-badge\&logo=github" alt="GitHub Profile" />
-
-&#x20; </a>
-
-</p>
-
-
-
-\---
+<h3 align="center">Abhinav Anand</h3>
 
 
 
 <p align="center">
 
-&#x20; <b>OpsPilot</b>
+&#x20; <a href="https://github.com/AbhinavAnand-10">GitHub Profile</a>
 
-&#x20; <br />
+</p>
 
-&#x20; Bringing structure and clarity to customer support operations. 🚀
+
+
+<p align="center">
+
+&#x20; <strong>OpsPilot</strong> — Bringing structure and clarity to customer support operations. 🚀
 
 </p>
 
