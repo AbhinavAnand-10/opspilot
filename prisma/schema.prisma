@@ -1,0 +1,255 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum TicketStatus {
+  NEW
+  OPEN
+  PENDING
+  RESOLVED
+}
+
+enum TicketPriority {
+  URGENT
+  HIGH
+  NORMAL
+  LOW
+}
+
+enum MessageKind {
+  CUSTOMER
+  AGENT
+  NOTE
+  EVENT
+}
+
+enum MembershipRole {
+  OWNER
+  ADMIN
+  AGENT
+  VIEWER
+}
+
+enum DocumentStatus {
+  PENDING
+  PROCESSING
+  READY
+  FAILED
+}
+
+model Organization {
+  id        String   @id @default(cuid())
+  name      String
+  slug      String   @unique
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @db.Timestamptz(3)
+
+  memberships Membership[]
+  customers   Customer[]
+  tickets     Ticket[]
+  documents   KnowledgeDocument[]
+  auditEvents AuditEvent[]
+}
+
+model User {
+  id            String   @id @default(cuid())
+  name          String
+  email         String   @unique
+  emailVerified Boolean  @default(false)
+  image         String?
+  createdAt     DateTime @default(now()) @db.Timestamptz(3)
+  updatedAt     DateTime @updatedAt @db.Timestamptz(3)
+
+  memberships       Membership[]
+  messages          Message[]           @relation("MessageAuthor")
+  documentsUploaded KnowledgeDocument[] @relation("DocumentUploader")
+  auditEvents       AuditEvent[]        @relation("AuditActor")
+  sessions          Session[]
+  accounts          Account[]
+}
+
+model Membership {
+  id             String         @id @default(cuid())
+  organizationId String
+  userId         String
+  role           MembershipRole @default(AGENT)
+  createdAt      DateTime       @default(now()) @db.Timestamptz(3)
+
+  organization    Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  user            User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  assignedTickets Ticket[]     @relation("TicketAssignee")
+
+  @@unique([organizationId, userId])
+  @@index([userId])
+  @@index([organizationId, role])
+}
+
+model Customer {
+  id              String    @id @default(cuid())
+  organizationId  String
+  name            String
+  email           String
+  company         String?
+  plan            String?
+  customerSince   DateTime? @db.Timestamptz(3)
+  previousTickets Int       @default(0)
+  createdAt       DateTime  @default(now()) @db.Timestamptz(3)
+  updatedAt       DateTime  @updatedAt @db.Timestamptz(3)
+
+  organization Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  tickets      Ticket[]
+
+  @@unique([organizationId, email])
+  @@index([organizationId, name])
+}
+
+model Ticket {
+  id                   String         @id @default(cuid())
+  ticketNumber         String
+  subject              String
+  status               TicketStatus   @default(NEW)
+  priority             TicketPriority @default(NORMAL)
+  organizationId       String
+  customerId           String
+  assigneeMembershipId String?
+  slaDueAt             DateTime?      @db.Timestamptz(3)
+  tags                 String[]       @default([])
+  unread               Boolean        @default(false)
+  createdAt            DateTime       @default(now()) @db.Timestamptz(3)
+  updatedAt            DateTime       @updatedAt @db.Timestamptz(3)
+  resolvedAt           DateTime?      @db.Timestamptz(3)
+
+  organization Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  customer     Customer     @relation(fields: [customerId], references: [id], onDelete: Restrict)
+  assignee     Membership?  @relation("TicketAssignee", fields: [assigneeMembershipId], references: [id], onDelete: SetNull)
+  messages     Message[]
+  auditEvents  AuditEvent[]
+
+  @@unique([organizationId, ticketNumber])
+  @@index([organizationId, status, updatedAt])
+  @@index([organizationId, priority, status])
+  @@index([organizationId, assigneeMembershipId, status])
+  @@index([customerId, createdAt])
+}
+
+model Message {
+  id           String      @id @default(cuid())
+  ticketId     String
+  kind         MessageKind
+  authorUserId String?
+  authorName   String
+  authorEmail  String?
+  body         String      @db.Text
+  createdAt    DateTime    @default(now()) @db.Timestamptz(3)
+
+  ticket     Ticket @relation(fields: [ticketId], references: [id], onDelete: Cascade)
+  authorUser User?  @relation("MessageAuthor", fields: [authorUserId], references: [id], onDelete: SetNull)
+
+  @@index([ticketId, createdAt])
+  @@index([authorUserId])
+}
+
+model KnowledgeDocument {
+  id              String         @id @default(cuid())
+  organizationId  String
+  title           String
+  originalName    String
+  mimeType        String
+  storageKey      String?
+  status          DocumentStatus @default(PENDING)
+  processingError String?
+  uploadedById    String?
+  createdAt       DateTime       @default(now()) @db.Timestamptz(3)
+  updatedAt       DateTime       @updatedAt @db.Timestamptz(3)
+
+  organization Organization     @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  uploadedBy   User?            @relation("DocumentUploader", fields: [uploadedById], references: [id], onDelete: SetNull)
+  chunks       KnowledgeChunk[]
+
+  @@index([organizationId, status])
+}
+
+model KnowledgeChunk {
+  id         String   @id @default(cuid())
+  documentId String
+  chunkIndex Int
+  content    String   @db.Text
+  pageNumber Int?
+  createdAt  DateTime @default(now()) @db.Timestamptz(3)
+
+  document KnowledgeDocument @relation(fields: [documentId], references: [id], onDelete: Cascade)
+
+  @@unique([documentId, chunkIndex])
+  @@index([documentId])
+}
+
+model AuditEvent {
+  id             String   @id @default(cuid())
+  organizationId String
+  actorUserId    String?
+  ticketId       String?
+  action         String
+  summary        String
+  metadata       Json?
+  createdAt      DateTime @default(now()) @db.Timestamptz(3)
+
+  organization Organization @relation(fields: [organizationId], references: [id], onDelete: Cascade)
+  actorUser    User?        @relation("AuditActor", fields: [actorUserId], references: [id], onDelete: SetNull)
+  ticket       Ticket?      @relation(fields: [ticketId], references: [id], onDelete: SetNull)
+
+  @@index([organizationId, createdAt])
+  @@index([ticketId, createdAt])
+}
+
+model Session {
+  id        String   @id @default(cuid())
+  expiresAt DateTime @db.Timestamptz(3)
+  token     String   @unique
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  updatedAt DateTime @default(now()) @updatedAt @db.Timestamptz(3)
+  ipAddress String?
+  userAgent String?
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("session")
+}
+
+model Account {
+  id                    String    @id @default(cuid())
+  accountId             String
+  providerId            String
+  userId                String
+  user                  User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  accessToken           String?   @db.Text
+  refreshToken          String?   @db.Text
+  idToken               String?   @db.Text
+  accessTokenExpiresAt  DateTime? @db.Timestamptz(3)
+  refreshTokenExpiresAt DateTime? @db.Timestamptz(3)
+  scope                 String?
+  password              String?   @db.Text
+  createdAt             DateTime  @default(now()) @db.Timestamptz(3)
+  updatedAt             DateTime  @default(now()) @updatedAt @db.Timestamptz(3)
+
+  @@unique([providerId, accountId])
+  @@index([userId])
+  @@map("account")
+}
+
+model Verification {
+  id         String   @id @default(cuid())
+  identifier String
+  value      String   @db.Text
+  expiresAt  DateTime @db.Timestamptz(3)
+  createdAt  DateTime @default(now()) @db.Timestamptz(3)
+  updatedAt  DateTime @default(now()) @updatedAt @db.Timestamptz(3)
+
+  @@index([identifier])
+  @@map("verification")
+}
